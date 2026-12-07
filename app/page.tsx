@@ -39,12 +39,12 @@ export default function HomePage() {
       {/* HERO SECTION — main introduction */}
       <section className="flex flex-col items-center justify-center h-screen w-full px-4 text-center space-y-6">
         <motion.h1
-          className="text-5xl md:text-7xl font-bold tracking-tight"
+          className="max-w-4xl text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight text-balance"
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1 }}
         >
-          Developer
+          Full-stack developer building web products
         </motion.h1>
 
         <motion.p
@@ -53,7 +53,7 @@ export default function HomePage() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.2, duration: 1 }}
         >
-          Coding the future, one line at a time
+          I’m Diogo Gonçalves, a software developer based in Portugal.
         </motion.p>
 
         {/* Hero Buttons */}

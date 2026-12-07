@@ -9,7 +9,7 @@ import { AnimatedBackground } from "@/components/AnimatedBackground"
  */
 export const metadata: Metadata = {
   title: "Diogo Gonçalves – Portfolio",
-  description: "Coding the future, one line at a time",
+  description: "Portfolio of Diogo Gonçalves, a full-stack developer and creator of Giro, an online booking platform for small businesses.",
 }
 
 /**
