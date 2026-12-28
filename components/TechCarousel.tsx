@@ -20,6 +20,11 @@ const technologies = [
   { name: "C#", logo: "/logos/csharp.svg", url: "https://dotnet.microsoft.com/en-us/languages/csharp" },
   { name: "Laravel", logo: "/logos/laravel.svg", url: "https://laravel.com/" },
   { name: "TypeScript", logo: "/logos/typescript.svg", url: "https://www.typescriptlang.org/" },
+  { name: "Swift", logo: "/logos/swift.svg", url: "https://www.swift.org/" },
+  { name: "Supabase", logo: "/logos/supabase.svg", url: "https://supabase.com/" },
+  { name: "PostgreSQL", logo: "/logos/postgresql.svg", url: "https://www.postgresql.org/" },
+  { name: "SQL Server", logo: "/logos/sqlserver.svg", url: "https://www.microsoft.com/sql-server" },
+  { name: "Azure", logo: "/logos/azure.svg", url: "https://azure.microsoft.com/" },
   { name: "Git", logo: "/logos/git.svg", url: "https://git-scm.com/" },
 ]
 
@@ -53,7 +58,7 @@ export default function TechCarousel() {
     let frameId: number
 
     const loop = () => {
-      // Smooth interpolation — gradually accelerates or decelerates
+      // Smooth interpolation: gradually accelerates or decelerates
       currentSpeed += (targetSpeed - currentSpeed) * 0.1
 
       x -= currentSpeed
@@ -110,7 +115,7 @@ export default function TechCarousel() {
                   src={tech.logo}
                   alt={tech.name}
                   fill
-                  className="object-contain"
+                  className="object-contain brightness-0 invert"
                 />
               </div>
 

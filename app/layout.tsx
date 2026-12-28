@@ -4,12 +4,24 @@ import Navbar from "@/components/Navbar"
 import { Footer } from "@/components/Footer"
 import { AnimatedBackground } from "@/components/AnimatedBackground"
 
+const description =
+  "Full-stack developer in Portugal. Creator of Giro, an online booking platform for small businesses, and Daytile, a habit tracker for iPhone."
+
 /**
  * Application metadata used by Next.js for SEO and browser configuration.
  */
 export const metadata: Metadata = {
-  title: "Diogo Gonçalves – Portfolio",
-  description: "Portfolio of Diogo Gonçalves, a full-stack developer and creator of Giro, an online booking platform for small businesses.",
+  metadataBase: new URL("https://dgportfolio.pt"),
+  title: "Diogo Gonçalves - Portfolio",
+  description,
+  openGraph: {
+    title: "Diogo Gonçalves - Portfolio",
+    description,
+    url: "/",
+    type: "website",
+    images: [{ url: "/og.png", width: 1200, height: 630 }],
+  },
+  twitter: { card: "summary_large_image" },
 }
 
 /**

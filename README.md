@@ -1,4 +1,4 @@
-# Diogo Gonçalves – Portfolio
+# Diogo Gonçalves - Portfolio
 
 A responsive and interactive personal portfolio built with **Next.js 14**, **TypeScript**, and **Tailwind CSS**.  
 Showcasing my projects, technologies, and professional journey as a **Full Stack Developer**.
@@ -13,7 +13,7 @@ This website serves as my personal space to present who I am, what I’ve built,
 It features smooth animations, real-time GitHub updates, and an interactive design optimized for performance and accessibility.
 
 **Live website:** [dgportfolio.pt](https://dgportfolio.pt)  
-**Repository:** [GitHub – DCoelhoo/Portfolio-3.0](https://github.com/DCoelhoo/Portfolio-3.0)
+**Repository:** [GitHub: DCoelhoo/Portfolio-3.0](https://github.com/DCoelhoo/Portfolio-3.0)
 
 ---
 
@@ -30,12 +30,12 @@ Built using modern web technologies:
 
 ## Features
 
-- About Me Section – Introduces my background, skills, and values  
-- Projects Showcase – Displays personal and professional projects  
-- Technologies Carousel – Continuously scrolling list of tools and frameworks I use  
-- Updates Feed – Fetches and displays my latest GitHub commits and blog posts  
-- Contact Form – Simple and secure Formspree integration  
-- Animated Background – Parallax-based motion background with particles  
+- About Me Section: Introduces my background, skills, and values  
+- Projects Showcase: Displays personal and professional projects  
+- Technologies Carousel: Continuously scrolling list of tools and frameworks I use  
+- Updates Feed: Fetches and displays my latest GitHub commits and blog posts  
+- Contact Form: Simple and secure Formspree integration  
+- Animated Background: Parallax-based motion background with particles  
 
 ---
 

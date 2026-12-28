@@ -13,34 +13,40 @@ import booking from "@/public/projects/giro-booking.webp";
  */
 const projects = [
   {
-    title: "Telegram Bot",
-    desc: "A simple Telegram bot using Python and the python-telegram-bot library.",
-    link: "https://github.com/DCoelhoo/TelegramBot",
+    title: "Daytile: Habit tracker for iPhone",
+    desc: "A native iOS app that I designed, built and published on the App Store. It includes streaks, statistics, widgets, reminders and iCloud sync.",
+    tech: "Swift · SwiftUI · CloudKit · StoreKit · WidgetKit",
+    link: "https://dcoelhoo.github.io/daytile-site/",
   },
   {
-    title: "Gym Management Website",
-    desc: "A modern web app for gym management built with React, Supabase, and TailwindCSS. It includes both public and private pages.",
-    link: "https://github.com/DCoelhoo/Gym-Website",
-  },
-  {
-    title: "Erasmus Project",
-    desc: "Website developed using PHP and Laravel framework that enables users to view, search, and filter training or procedures descriptions based on a structured XML data source.",
-    link: "https://github.com/DCoelhoo/Portfolio-3.0",
-  },
-  {
-    title: "UPropertyMarket",
-    desc: "A platform to buy and sell properties without comissions.",
-    link: "https://upropertymarket.pt",
-  },
-  {
-    title: "Notifica - Segurança do Doente",
-    desc: "NOTIFICA is the national platform for reporting and managing patient-safety incidents across the healthcare system.",
+    title: "Notifica: Patient-safety reporting",
+    desc: "Portugal’s national platform for reporting and managing patient-safety incidents. I develop features, fix bugs, improve accessibility and support releases to production.",
+    tech: "C# · ASP.NET MVC · JavaScript · SQL Server · Azure",
     link: "https://notifica.dgs.min-saude.pt",
   },
   {
-    title: "Daytile: Habit Tracker",
-    desc: "Daytile is a simple habit tracker IOS app.",
-    link: "https://dcoelhoo.github.io/daytile-site/",
+    title: "UPropertyMarket: Homes without commissions",
+    desc: "A platform where owners and buyers talk directly, schedule visits and keep documents in one place. Currently in pre-launch.",
+    tech: "Next.js · React · TypeScript · Supabase · PostgreSQL",
+    link: "https://upropertymarket.pt",
+  },
+  {
+    title: "Erasmus+ project: Training procedure manager",
+    desc: "A web app built at Vilniaus kolegija, in Lithuania, to search and manage training procedures imported from XML, with an admin panel, statistics and charts.",
+    tech: "PHP · Laravel · Tailwind CSS · Chart.js",
+    link: "https://github.com/DCoelhoo/xml-project-viko",
+  },
+  {
+    title: "Gym management website",
+    desc: "A web app for gyms, with public pages and a private area.",
+    tech: "React · Supabase · Tailwind CSS",
+    link: "https://github.com/DCoelhoo/Gym-Website",
+  },
+  {
+    title: "Telegram Bot",
+    desc: "A simple bot built with the python-telegram-bot library.",
+    tech: "Python",
+    link: "https://github.com/DCoelhoo/TelegramBot",
   },
 ];
 
@@ -66,15 +72,15 @@ export default function Projects() {
       >
         <div>
           <h3 id="giro-title" className="text-2xl font-semibold text-balance sm:text-3xl">
-            Giro — Online booking for small businesses
+            Giro: Online booking for small businesses
           </h3>
           <p className="mt-4 leading-relaxed text-white/80">
-            A booking platform that gives businesses a public page where customers can
-            book online, plus a dashboard to manage availability and appointments.
+            Customers book through a public page, and the business manages its team,
+            availability and appointments in one dashboard.
           </p>
           <p className="mt-3 text-sm leading-relaxed text-white/70">
-            When a business changes its opening hours, Giro checks for conflicts with
-            existing appointments before saving the new schedule.
+            When opening hours change, Giro checks for conflicts with existing
+            appointments before saving.
           </p>
           <p className="mt-4 text-sm text-cyan-200">
             React · TypeScript · Cloudflare Workers · D1
@@ -139,6 +145,9 @@ export default function Projects() {
 
               {/* Project Description */}
               <p className="text-sm text-white/70">{project.desc}</p>
+
+              {/* Project Technologies */}
+              <p className="mt-3 text-xs text-cyan-200">{project.tech}</p>
             </Link>
           </motion.div>
         ))}

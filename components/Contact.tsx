@@ -64,8 +64,7 @@ export default function ContactSection() {
 
       {/* Section Description */}
       <p className="text-white/70 mb-10">
-        Have a project in mind or just want to say hi?  
-        Feel free to reach out!
+        Have a project in mind, or a role you think I’d fit? Send me a message.
       </p>
 
       {/* Contact Form */}

@@ -22,44 +22,49 @@ export default function AboutSection() {
   /** Timeline entries for career and education milestones */
   const timeline = [
     {
-      year: "January 2026",
-      text: "Winning Consulting - Full Stack Developer",
+      period: "January 2026 to present",
+      title: "Full Stack Developer, Winning Consulting",
+      desc: "Development and maintenance of Notifica, from new features and accessibility to production releases.",
     },
     {
-      year: "September 2025",
-      text: "ERASMUS+ Internship in Vilnius, Lithuania as Full Stack Developer",
+      period: "September to December 2025",
+      title: "Full Stack Developer Intern, Erasmus+, Vilnius",
+      desc: "Built a Laravel app to manage training procedures, with an admin panel and XML import.",
     },
     {
-      year: "March 2025",
-      text: "Invisible Meaning – Internship as Full Stack Developer",
+      period: "March to June 2025",
+      title: "Full Stack Developer Intern, Invisible Meaning",
+      desc: "Built a web app that generates customizable PDF documents, with a drag-and-drop layout editor.",
     },
     {
-      year: "January 2025",
-      text: "Freelance Backend Developer",
+      period: "January 2025 to present",
+      title: "Freelance Software Developer",
+      desc: "Built UPropertyMarket, a real estate platform with Next.js and Supabase, including authentication, roles and permissions.",
     },
     {
-      year: "October 2022",
-      text: "Bachelor’s Degree in Computer Engineering",
+      period: "2022 to 2025",
+      title: "Bachelor’s Degree in Computer Engineering",
+      desc: "ISTEC, Lisbon",
     },
     {
-      year: "March 2022",
-      text: "Werk It Solutions – Full Stack Developer",
+      period: "March 2022 to December 2024",
+      title: "Full Stack Developer, Werk It Solutions",
+      desc: "Maintained web platforms for patient examination data and kept their databases consistent.",
     },
     {
-      year: "September 2020",
-      text: "Professional Higher Technical Course (CTeSP) in Mobile Device Development",
+      period: "2020 to 2022",
+      title: "Professional Higher Technical Course (CTeSP) in Mobile Device Development",
+      desc: "ISTEC, Lisbon",
     },
     {
-      year: "June 2020",
-      text: "LogicWise - Internship as Frontend Developer",
+      period: "Summers of 2019 and 2020",
+      title: "Frontend Developer Intern, LogicWise",
+      desc: "Frontend development with HTML, CSS and WordPress, plus helpdesk support.",
     },
     {
-      year: "June 2019",
-      text: "LogicWise - Internship as Frontend Developer",
-    },
-    {
-      year: "September 2017",
-      text: "Professional Course in Computer Equipment Management",
+      period: "2017 to 2020",
+      title: "Professional Course in Computer Equipment Management",
+      desc: "Escola Secundária da Ramada",
     },
   ];
 
@@ -79,20 +84,26 @@ export default function AboutSection() {
       </motion.h2>
 
       {/* Main Description */}
-      <motion.p
-        className="text-white/70 leading-relaxed mb-4 max-w-2xl"
+      <motion.div
+        className="text-white/70 leading-relaxed mb-4 max-w-2xl space-y-4"
         initial={{ opacity: 0, y: 10 }}
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.2, duration: 0.6 }}
       >
-        Hey, my name is Diogo and I’m a Computer Engineering graduate passionate
-        about building efficient, user-focused web applications. With hands-on
-        experience in full-stack development, systems design, and project
-        collaboration, I strive to turn technical knowledge into practical,
-        meaningful solutions that make technology simple, intuitive, and
-        genuinely useful helping people spend less time managing technology
-        and more time living their lives.
-      </motion.p>
+        <p>
+          I’m a full-stack developer with a degree in Computer Engineering. I
+          currently work on Notifica, Portugal’s national platform for reporting
+          patient-safety incidents.
+        </p>
+        <p>
+          I also build my own products. Giro lets small businesses take bookings
+          online, and Daytile helps people keep daily habits. Both are live today.
+        </p>
+        <p>
+          I care about software that is simple to use and saves people time. I
+          work with React, Next.js, TypeScript, C# and Swift.
+        </p>
+      </motion.div>
 
       {/* Soft Skills */}
       <motion.div
@@ -131,11 +142,11 @@ export default function AboutSection() {
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.3, duration: 0.8 }}
       >
+        <h3 className="text-2xl font-semibold text-cyan-400 mb-10">
+          Experience and Education
+        </h3>
         <div className="relative w-full max-w-4xl">
-          {/* Timeline Vertical Line */}
-          <div className="absolute left-1/2 transform -translate-x-1/2 w-[2px] bg-cyan-400/40 h-full" />
-
-          <div className="space-y-12">
+          <div className="space-y-4">
             {timeline.map((item, i) => (
               <div
                 key={i}
@@ -143,10 +154,15 @@ export default function AboutSection() {
               >
                 {/* Timeline Dot */}
                 <div className="w-4 h-4 rounded-full bg-cyan-400 shadow-[0_0_10px_rgba(34,211,238,0.7)] mb-4" />
-                <p className="text-cyan-400 font-semibold">{item.year}</p>
-                <p className="text-white/70 text-sm mt-2 leading-relaxed max-w-xs">
-                  {item.text}
+                <p className="text-cyan-400 font-semibold">{item.period}</p>
+                <h4 className="text-white font-medium mt-2 max-w-md">{item.title}</h4>
+                <p className="text-white/70 text-sm mt-1 leading-relaxed max-w-md">
+                  {item.desc}
                 </p>
+                {/* Connector to the next entry, kept clear of the text */}
+                {i < timeline.length - 1 && (
+                  <div className="mt-4 h-10 w-[2px] bg-cyan-400/40" />
+                )}
               </div>
             ))}
           </div>

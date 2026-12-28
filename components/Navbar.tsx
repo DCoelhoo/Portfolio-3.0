@@ -30,7 +30,6 @@ export default function Navbar() {
     { label: "Home", id: "home" },
     { label: "About", id: "about" },
     { label: "Projects", id: "projects" },
-    { label: "Updates", id: "updates" },
     { label: "Contact", id: "contact" },
   ]
 
