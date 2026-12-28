@@ -100,8 +100,7 @@ export default function AboutSection() {
           online, and Daytile helps people keep daily habits. Both are live today.
         </p>
         <p>
-          I care about software that is simple to use and saves people time. I
-          work with React, Next.js, TypeScript, C# and Swift.
+          I care about software that is simple to use and saves people time.
         </p>
       </motion.div>
 
