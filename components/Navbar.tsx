@@ -5,21 +5,18 @@ import { motion, AnimatePresence } from "framer-motion"
 
 export default function Navbar() {
   const [visible, setVisible] = useState(true)
-  const [lastScrollY, setLastScrollY] = useState(0)
 
+  // Hide the bar when scrolling down and show it again when scrolling up
   useEffect(() => {
+    let lastScrollY = window.scrollY
     const handleScroll = () => {
-      if (window.scrollY > lastScrollY && window.scrollY > 80) {
-        setVisible(false)
-      } else {
-        setVisible(true)
-      }
-      setLastScrollY(window.scrollY)
+      setVisible(window.scrollY <= lastScrollY || window.scrollY <= 80)
+      lastScrollY = window.scrollY
     }
 
-    window.addEventListener("scroll", handleScroll)
+    window.addEventListener("scroll", handleScroll, { passive: true })
     return () => window.removeEventListener("scroll", handleScroll)
-  }, [lastScrollY])
+  }, [])
 
   const scrollToSection = (id: string) => {
     const el = document.getElementById(id)
@@ -42,7 +39,7 @@ export default function Navbar() {
           exit={{ y: -80, opacity: 0 }}
           transition={{ duration: 0.4 }}
           className="fixed top-0 left-0 w-full z-50 px-4 sm:px-8 py-4 flex justify-between items-center 
-                     bg-zinc-900/30 backdrop-blur-md border-b border-white/10 text-white
+                     bg-zinc-950/90 border-b border-white/10 text-white
                      shadow-[0_2px_10px_rgba(0,0,0,0.2)]"
         >
           {/* 🔹 Logo com glow */}
@@ -50,14 +47,7 @@ export default function Navbar() {
             className="text-cyan-400 font-bold text-lg cursor-pointer select-none tracking-tight"
             onClick={() => scrollToSection("home")}
             whileHover={{ scale: 1.05 }}
-            animate={{
-              textShadow: [
-                "0 0 4px rgba(34,211,238,0.6)",
-                "0 0 12px rgba(34,211,238,0.8)",
-                "0 0 4px rgba(34,211,238,0.6)",
-              ],
-            }}
-            transition={{ duration: 3, repeat: Infinity, repeatType: "mirror" }}
+            style={{ textShadow: "0 0 8px rgba(34,211,238,0.7)" }}
           >
             dgportfolio
           </motion.span>

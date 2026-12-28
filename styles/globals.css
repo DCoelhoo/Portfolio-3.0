@@ -40,3 +40,67 @@ body {
   -ms-overflow-style: none; /* for IE and Edge */
   scrollbar-width: none; /* for Firefox */
 }
+
+/* 
+  === Looping Animations ===
+  Only transform and opacity are animated, so no frame needs a repaint.
+*/
+.bg-gradient-drift {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 200%;
+  height: 200%;
+  background:
+    radial-gradient(circle at 20% 30%, rgba(34, 211, 238, 0.2), transparent 60%),
+    radial-gradient(circle at 80% 70%, rgba(147, 51, 234, 0.22), transparent 60%),
+    radial-gradient(circle at 50% 50%, rgba(14, 165, 233, 0.14), transparent 80%);
+  animation: gradient-drift 25s linear infinite;
+  will-change: transform;
+}
+
+.bg-particle {
+  position: absolute;
+  border-radius: 9999px;
+  background: rgba(103, 232, 249, 0.3);
+  opacity: 0.35;
+  animation: particle-float 8s ease-in-out infinite;
+}
+
+.tech-track {
+  animation: tech-scroll 85s linear infinite;
+  will-change: transform;
+}
+
+.tech-track:hover,
+.tech-track:focus-within {
+  animation-play-state: paused;
+}
+
+@keyframes gradient-drift {
+  50% {
+    transform: translate3d(-50%, -50%, 0);
+  }
+}
+
+@keyframes particle-float {
+  50% {
+    transform: translate3d(2px, -14px, 0);
+    opacity: 0.9;
+  }
+}
+
+/* The track holds the list twice, so half its width is one full loop */
+@keyframes tech-scroll {
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bg-gradient-drift,
+  .bg-particle,
+  .tech-track {
+    animation: none;
+  }
+}

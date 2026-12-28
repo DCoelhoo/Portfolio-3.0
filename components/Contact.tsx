@@ -57,6 +57,7 @@ export default function ContactSection() {
         className="text-3xl font-bold text-cyan-400 mb-6"
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
         transition={{ duration: 0.6 }}
       >
         Contact Me
@@ -70,9 +71,10 @@ export default function ContactSection() {
       {/* Contact Form */}
       <motion.form
         onSubmit={handleSubmit}
-        className="w-full bg-zinc-900/40 border border-zinc-800 rounded-2xl p-8 space-y-4 shadow-lg backdrop-blur-md relative"
+        className="w-full bg-zinc-900/60 border border-zinc-800 rounded-2xl p-8 space-y-4 shadow-lg relative"
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
         transition={{ delay: 0.3, duration: 0.6 }}
       >
         {/* Success Message Overlay */}

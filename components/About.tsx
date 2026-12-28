@@ -78,6 +78,7 @@ export default function AboutSection() {
         className="text-3xl font-bold text-cyan-400 mb-6"
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
         transition={{ duration: 0.6 }}
       >
         About Me
@@ -88,6 +89,7 @@ export default function AboutSection() {
         className="text-white/70 leading-relaxed mb-4 max-w-2xl space-y-4"
         initial={{ opacity: 0, y: 10 }}
         whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
         transition={{ delay: 0.2, duration: 0.6 }}
       >
         <p>
@@ -110,6 +112,7 @@ export default function AboutSection() {
         className="flex flex-wrap justify-center gap-3 mt-8"
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
+        viewport={{ once: true }}
         transition={{ delay: 0.6, duration: 0.8 }}
       >
         {softSkills.map((skill) => (
@@ -140,6 +143,7 @@ export default function AboutSection() {
         className="mt-16 flex flex-col items-center w-full"
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
         transition={{ delay: 0.3, duration: 0.8 }}
       >
         <h3 className="text-2xl font-semibold text-cyan-400 mb-10">
