@@ -39,7 +39,7 @@ export default function AboutSection() {
     {
       period: "January 2025 to present",
       title: "Freelance Software Developer",
-      desc: "Built UPropertyMarket, a real estate platform with Next.js and Supabase, including authentication, roles and permissions.",
+      desc: "Built UPropertyMarket, a real estate platform with Next.js and Supabase, including authentication, roles and permissions. Also developed and maintained web platforms for GoInvest.",
     },
     {
       period: "2022 to 2025",
@@ -49,7 +49,7 @@ export default function AboutSection() {
     {
       period: "March 2022 to December 2024",
       title: "Full Stack Developer, Werk It Solutions",
-      desc: "Maintained web platforms for patient examination data and kept their databases consistent.",
+      desc: "Started as an intern and stayed on as a permanent developer. Maintained web platforms for patient examination data and kept their databases consistent.",
     },
     {
       period: "2020 to 2022",
