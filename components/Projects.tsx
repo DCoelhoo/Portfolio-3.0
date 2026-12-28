@@ -17,36 +17,42 @@ const projects = [
     desc: "A native iOS app that I designed, built and published on the App Store. It includes streaks, statistics, widgets, reminders and iCloud sync.",
     tech: "Swift · SwiftUI · CloudKit · StoreKit · WidgetKit",
     link: "https://dcoelhoo.github.io/daytile-site/",
+    action: "Visit Daytile",
   },
   {
     title: "Notifica: Patient-safety reporting",
     desc: "Portugal’s national platform for reporting and managing patient-safety incidents. I develop features, fix bugs, improve accessibility and support releases to production.",
     tech: "C# · ASP.NET MVC · JavaScript · SQL Server · Azure",
     link: "https://notifica.dgs.min-saude.pt",
+    action: "Visit Notifica",
   },
   {
     title: "UPropertyMarket: Homes without commissions",
     desc: "A platform where owners and buyers talk directly, schedule visits and keep documents in one place. Currently in pre-launch.",
     tech: "Next.js · React · TypeScript · Supabase · PostgreSQL",
     link: "https://upropertymarket.pt",
+    action: "Visit UPropertyMarket",
   },
   {
     title: "Erasmus+ project: Training procedure manager",
     desc: "A web app built at Vilniaus kolegija, in Lithuania, to search and manage training procedures imported from XML, with an admin panel, statistics and charts.",
     tech: "PHP · Laravel · Tailwind CSS · Chart.js",
     link: "https://github.com/DCoelhoo/xml-project-viko",
+    action: "View code",
   },
   {
     title: "Gym management website",
     desc: "A web app for gyms, with public pages and a private area.",
     tech: "React · Supabase · Tailwind CSS",
     link: "https://github.com/DCoelhoo/Gym-Website",
+    action: "View code",
   },
   {
     title: "Telegram Bot",
     desc: "A simple bot built with the python-telegram-bot library.",
     tech: "Python",
     link: "https://github.com/DCoelhoo/TelegramBot",
+    action: "View code",
   },
 ];
 
@@ -119,10 +125,10 @@ export default function Projects() {
               hidden: { opacity: 0, y: 50, scale: 0.95 },
               visible: { opacity: 1, y: 0, scale: 1 },
             }}
+            className="rounded-2xl"
             whileHover={{
               y: -8,
               scale: 1.02,
-              borderColor: "rgba(34,211,238,0.9)",
               boxShadow: "0 0 25px rgba(34,211,238,0.2)",
             }}
             transition={{
@@ -136,18 +142,23 @@ export default function Projects() {
               href={project.link}
               target="_blank"
               rel="noopener noreferrer"
-              className="block h-full p-6 rounded-xl border border-white/10 bg-white/5 transition-all duration-300 hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-cyan-400"
+              className="flex h-full flex-col items-start rounded-2xl border border-cyan-400/30 bg-cyan-950/25 p-5 text-left transition-colors duration-300 hover:border-cyan-400/80 hover:bg-cyan-950/40 focus:outline-none focus:ring-2 focus:ring-cyan-400"
             >
               {/* Project Title */}
-              <h3 className="font-semibold text-lg mb-2 text-white">
+              <h3 className="text-lg font-semibold text-balance text-white">
                 {project.title}
               </h3>
 
               {/* Project Description */}
-              <p className="text-sm text-white/70">{project.desc}</p>
+              <p className="mt-3 text-sm leading-relaxed text-white/80">{project.desc}</p>
 
               {/* Project Technologies */}
-              <p className="mt-3 text-xs text-cyan-200">{project.tech}</p>
+              <p className="mt-3 mb-5 text-xs text-cyan-200">{project.tech}</p>
+
+              {/* Call to action, styled like the Giro button */}
+              <span className="mt-auto inline-flex items-center gap-1.5 rounded-lg border border-cyan-400/40 bg-cyan-500/15 px-3 py-1.5 text-sm font-medium text-cyan-100">
+                {project.action} <ArrowUpRight size={14} aria-hidden="true" />
+              </span>
             </Link>
           </motion.div>
         ))}

@@ -44,7 +44,7 @@ export default function HomePage() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1 }}
         >
-          Full-stack developer building web and mobile products
+          Full-stack developer
         </motion.h1>
 
         <motion.p
