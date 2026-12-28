@@ -41,7 +41,7 @@ export default function Navbar() {
           animate={{ y: 0, opacity: 1 }}
           exit={{ y: -80, opacity: 0 }}
           transition={{ duration: 0.4 }}
-          className="fixed top-0 left-0 w-full z-50 px-8 py-4 flex justify-between items-center 
+          className="fixed top-0 left-0 w-full z-50 px-4 sm:px-8 py-4 flex justify-between items-center 
                      bg-zinc-900/30 backdrop-blur-md border-b border-white/10 text-white
                      shadow-[0_2px_10px_rgba(0,0,0,0.2)]"
         >
@@ -63,7 +63,7 @@ export default function Navbar() {
           </motion.span>
 
           {/* 🔹 Links com cursor e animação */}
-          <div className="flex gap-6 text-sm">
+          <div className="flex gap-4 sm:gap-6 text-sm">
             {navItems.map((item) => (
               <motion.button
                 key={item.id}
